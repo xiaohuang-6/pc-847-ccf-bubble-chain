@@ -1,0 +1,192 @@
+{
+  "n_tests": 38,
+  "n_passed": 38,
+  "tests": [
+    {
+      "test": "refuse_dash_O:scripts/prove_theorem_1.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_PYTHONOPTIMIZE:scripts/prove_theorem_1.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_dash_O:scripts/prove_theorem_2.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_PYTHONOPTIMIZE:scripts/prove_theorem_2.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_dash_O:scripts/prove_theorem_3.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_PYTHONOPTIMIZE:scripts/prove_theorem_3.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_dash_O:scripts/prove_theorem_4.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_PYTHONOPTIMIZE:scripts/prove_theorem_4.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_dash_O:scripts/audit_literature.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_PYTHONOPTIMIZE:scripts/audit_literature.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_dash_O:scripts/check_hygiene.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "refuse_PYTHONOPTIMIZE:scripts/check_hygiene.py",
+      "expected_rc": 2,
+      "got_rc": 2,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_swap_mode_split_5_8",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_flip_c2_sign",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_wrong_Iv_sum",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_drop_Ai_prime_weight",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_wrong_w2_weight",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_zero_c3_cancellation",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_corrupt_c3_sum",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_bad_finite_chi_conv",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_bad_ir_finiteness",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_wick_phase_violated",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t1_wick_r4_margin_corrupted",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t2_wrong_order_rho",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t2_wrong_type_tau",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t2_eh_factor2_error",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t2_violate_sup_bound",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t2_wrong_pihat_ratio",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t3_wrong_schwinger",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t3_positive_im_f1",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t3_bad_c1_log",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t4_nonzero_yennie_ir",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "t4_bad_orbit_factor",
+      "rejected_as_expected": true
+    },
+    {
+      "test": "hygiene_manifest_sha_tamper",
+      "expected_rc": 1,
+      "got_rc": 1,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "hygiene_pyc_planted",
+      "expected_rc": 1,
+      "got_rc": 1,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "hygiene_leak_path_planted",
+      "expected_rc": 1,
+      "got_rc": 1,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "hygiene_unbalanced_math",
+      "expected_rc": 1,
+      "got_rc": 1,
+      "rejected_as_expected": true
+    },
+    {
+      "test": "hygiene_hardcoded_bool_audit",
+      "expected_rc": 1,
+      "got_rc": 1,
+      "rejected_as_expected": true
+    }
+  ]
+}

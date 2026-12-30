@@ -1,0 +1,46 @@
+{
+  "theorem": "T4_Rxi_gauge_invariance_of_2loop_IR_log_and_orbit_check",
+  "delta_Z2_IR_general_Rxi": "-(3 - xi)/(2*pi) * alpha * ln(m/mu_gamma)",
+  "special_gauges": {
+    "Landau_xi0": {
+      "uv_pole": 0.0,
+      "ir_log_coeff_alpha_over_pi": -1.5
+    },
+    "Feynman_xi1": {
+      "uv_pole": -0.25,
+      "ir_log_coeff_alpha_over_pi": -1.0
+    },
+    "Yennie_xi3": {
+      "uv_pole": -0.75,
+      "ir_log_coeff_alpha_over_pi": 0.0
+    }
+  },
+  "two_loop_tree_shell_IR_sum_all_Rxi": "-2/pi * f_1(chi; 0) * ln(m/mu_gamma)  (strictly xi-independent)",
+  "soft_rainbow_window_log": "1/2 * ln(1/r) + 1/6 * ln(chi)",
+  "classical_orbit_checks": [
+    {
+      "chi": 0.0,
+      "slope_Feynman_ratio": 0.9999999989143725,
+      "target_Feynman_ratio": 1.0,
+      "slope_Longitudinal_ratio": 0.9999999989143725,
+      "target_Longitudinal_ratio": 1.0
+    },
+    {
+      "chi": 1.0,
+      "slope_Feynman_ratio": 2.9998680174018566,
+      "target_Feynman_ratio": 3.0,
+      "slope_Longitudinal_ratio": 0.9999999988239031,
+      "target_Longitudinal_ratio": 1.0
+    },
+    {
+      "chi": 10.0,
+      "slope_Feynman_ratio": 2.999986772477225,
+      "target_Feynman_ratio": 3.0,
+      "slope_Longitudinal_ratio": 0.9999999898674757,
+      "target_Longitudinal_ratio": 1.0
+    }
+  ],
+  "xi_bubble_const_at_xi2_err": 0.0,
+  "negative_control_bad_xi_slope": "1/pi",
+  "nielsen_note": "In general R_xi gauge, delta Z_2^{IR}(mu_gamma, xi) = -((3-xi)/(2*pi))*alpha*ln(m/mu_gamma) (zero in Yennie gauge xi=3). The longitudinal outer-rainbow total derivative yields +((xi-1)/(2*pi))*alpha*ln(m/mu_gamma)*f_1(chi;0), cancelling the xi-dependence of the counterterm identically: the tree-shell 1PI IR coefficient -(2/pi)*f_1(chi;0) is strictly independent of xi across all covariant R_xi gauges. Note: in the complex pole mass m_pole^{(2)} = M^{(2)} + M^{(1)} d_{p_slash} M^{(1)}, the counterterm cancels against delta Z_2 in d_{p_slash} M_R^{(1)}, and Nielsen invariance forces d_xi(d_{p_slash} M_bare^{(1)}) = -((xi-1)/(2*pi))*alpha*ln(1/r) (wait: exact cancellation requires checking the off-shell dressed-propagator derivative and real double-Compton emission for physical inclusive rates)."
+}

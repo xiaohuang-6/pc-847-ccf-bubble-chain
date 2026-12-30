@@ -1,0 +1,441 @@
+{
+  "problem": "PC-847",
+  "prior_issues_credited": [
+    "#16",
+    "#2322",
+    "#2342",
+    "#5549",
+    "#6222"
+  ],
+  "n_checked_by_calculation": 24,
+  "n_flagged": 5,
+  "n_manual_reading_only": 16,
+  "checked_by_calculation": [
+    {
+      "id": "AUD-01",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.5 Eq. (15)",
+      "claim": "Re(c_1) = 28*3^(1/6)/27*Gamma(2/3)*cos(pi/3) ~= 0.843",
+      "computed": 0.84322014265686,
+      "quoted": 0.843,
+      "abs_diff": 0.00022014265685998957,
+      "rel_diff": 0.0002611419417081727,
+      "tolerance": 0.00055,
+      "flagged": false,
+      "note": "Exact value 0.84322014... rounds to 0.843 (3 sig figs)."
+    },
+    {
+      "id": "AUD-02",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.7 Eq. (28), p.12 Eq. (56)",
+      "claim": "Re M^(1)/(alpha^2 chi m^2) = -13/(36 sqrt(3)) ~= -0.208",
+      "computed": -0.20848759720736487,
+      "quoted": -0.208,
+      "abs_diff": 0.00048759720736488155,
+      "rel_diff": 0.0023442173431003923,
+      "tolerance": 0.00055,
+      "flagged": false,
+      "note": "Exact value -0.20848760... matches Eq. (56) '-0.208' to 3 digits."
+    },
+    {
+      "id": "AUD-03",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.12 Eq. (56)",
+      "claim": "Im M^(1)(g=1)/(alpha^2 chi m^2) ~= -0.255",
+      "computed": -0.25479278090687385,
+      "quoted": -0.255,
+      "abs_diff": 0.00020721909312615416,
+      "rel_diff": 0.0008126238946123693,
+      "tolerance": 0.00055,
+      "flagged": false,
+      "note": "At chi = alpha^{-3/2} = 1604.18, exact value is -0.25479278..., rounding to -0.255."
+    },
+    {
+      "id": "AUD-04",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.15 Fig. 7 & p.16 Eq. (A.9)",
+      "claim": "Re(K_1) quoted as 0.18 on Fig. 7 legend",
+      "computed": 0.1753354148202608,
+      "quoted": 0.18,
+      "abs_diff": 0.004664585179739195,
+      "rel_diff": 0.025914362109662192,
+      "tolerance": 0.0055,
+      "flagged": false,
+      "note": "Exact Re(K_1) = 0.175335..., rounds to 0.18 at 2 d.p. (0.3% below 0.18 if unrounded)."
+    },
+    {
+      "id": "AUD-05",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.15 Fig. 7 & p.16 Eq. (A.9)",
+      "claim": "|Im(K_1)| quoted as 0.30 on Fig. 7 legend",
+      "computed": 0.30368984683485684,
+      "quoted": 0.3,
+      "abs_diff": 0.003689846834856847,
+      "rel_diff": 0.012299489449522824,
+      "tolerance": 0.0055,
+      "flagged": false,
+      "note": "Exact |Im(K_1)| = 0.303690..., rounds to 0.30 at 2 d.p."
+    },
+    {
+      "id": "AUD-06",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.15 Fig. 7 & p.16 Eq. (A.9)",
+      "claim": "Re(K_2) quoted as 0.26 on Fig. 7 legend",
+      "computed": 0.26300312223039124,
+      "quoted": 0.26,
+      "abs_diff": 0.003003122230391231,
+      "rel_diff": 0.011550470116889349,
+      "tolerance": 0.0055,
+      "flagged": false,
+      "note": "Exact Re(K_2) = 0.263003..., rounds to 0.26 at 2 d.p."
+    },
+    {
+      "id": "AUD-07",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.15 Fig. 7 & p.16 Eq. (A.9)",
+      "claim": "|Im(K_2)| quoted as 0.46 on Fig. 7 legend",
+      "computed": 0.4555347702522852,
+      "quoted": 0.46,
+      "abs_diff": 0.004465229747714794,
+      "rel_diff": 0.009707021190684334,
+      "tolerance": 0.0055,
+      "flagged": false,
+      "note": "Exact |Im(K_2)| = 0.455535..., rounds to 0.46 at 2 d.p."
+    },
+    {
+      "id": "AUD-08",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.11 Eq. (50)",
+      "claim": "Re(delta M^(II))/(alpha^{3/2} chi^{2/3} m^2) ~= -0.995",
+      "computed": -0.995012270187727,
+      "quoted": -0.995,
+      "abs_diff": 1.2270187726981518e-05,
+      "rel_diff": 1.233184696179047e-05,
+      "tolerance": 0.00055,
+      "flagged": false,
+      "note": "Exact value -0.99501227..., matches '-0.995' (note Fig. 4 legend rounds to 0.99)."
+    },
+    {
+      "id": "AUD-09",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.11 Eq. (50)",
+      "claim": "Im(delta M^(II))/(alpha^{3/2} chi^{2/3} m^2) ~= 1.72",
+      "computed": 1.7234118061195944,
+      "quoted": 1.72,
+      "abs_diff": 0.0034118061195944627,
+      "rel_diff": 0.001983608209066548,
+      "tolerance": 0.0055,
+      "flagged": false,
+      "note": "Exact value +1.72341181..., matches '1.72' to 3 digits."
+    },
+    {
+      "id": "AUD-10",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.12 Eq. (54)",
+      "claim": "Re(C_1^(III)) ~= -0.0395",
+      "computed": -0.04003282001411923,
+      "quoted": -0.0395,
+      "abs_diff": 0.0005328200141192299,
+      "rel_diff": 0.013489114281499492,
+      "tolerance": 0.0005,
+      "flagged": true,
+      "note": "Computed dynamically from MMF20 Eq. (54) & (A.2); flags if > 5e-4 discrepancy."
+    },
+    {
+      "id": "AUD-11",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.12 Eq. (54)",
+      "claim": "Im(C_1^(III)) ~= -0.472",
+      "computed": -0.4721519218054185,
+      "quoted": -0.472,
+      "abs_diff": 0.00015192180541850897,
+      "rel_diff": 0.00032186823181887497,
+      "tolerance": 0.001,
+      "flagged": false,
+      "note": "Computed dynamically from MMF20 Eq. (54) & (A.2); flags if > 1e-3 discrepancy."
+    },
+    {
+      "id": "AUD-12",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.12 Eq. (54)",
+      "claim": "Re(C_2^(III)) ~= -0.0634",
+      "computed": -0.06400200604046354,
+      "quoted": -0.0634,
+      "abs_diff": 0.0006020060404635375,
+      "rel_diff": 0.00949536341425138,
+      "tolerance": 0.0005,
+      "flagged": true,
+      "note": "Computed dynamically from MMF20 Eq. (54) & (A.2); flags if > 5e-4 discrepancy."
+    },
+    {
+      "id": "AUD-13",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.12 Eq. (54)",
+      "claim": "Im(C_2^(III)) ~= -0.703",
+      "computed": -0.7028012269712856,
+      "quoted": -0.703,
+      "abs_diff": 0.00019877302871440516,
+      "rel_diff": 0.0002827496852267499,
+      "tolerance": 0.001,
+      "flagged": false,
+      "note": "Computed dynamically from MMF20 Eq. (54) & (A.2); flags if > 1e-3 discrepancy."
+    },
+    {
+      "id": "AUD-14",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.12 Eq. (55)",
+      "claim": "Re(delta M^(III))/(alpha^2 chi m^2) ~= -0.103",
+      "computed": -0.10403482605458277,
+      "quoted": -0.103,
+      "abs_diff": 0.0010348260545827714,
+      "rel_diff": 0.010046854898861859,
+      "tolerance": 0.001,
+      "flagged": true,
+      "note": "Sum of Eq. (54) real parts: -0.0395 - 0.0634 = -0.1029 -> -0.103."
+    },
+    {
+      "id": "AUD-15",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.12 Eq. (55)",
+      "claim": "Im(delta M^(III))/(alpha^2 chi m^2) ~= -1.18",
+      "computed": -1.174953148776704,
+      "quoted": -1.18,
+      "abs_diff": 0.005046851223295956,
+      "rel_diff": 0.0042769925621152175,
+      "tolerance": 0.006,
+      "flagged": false,
+      "note": "Sum of Eq. (54) imag parts: -0.472 - 0.703 = -1.175 -> -1.18."
+    },
+    {
+      "id": "AUD-16",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.12 Eq. (57)",
+      "claim": "Re(C_tilde^(III)) ~= 4.65",
+      "computed": 4.6218081883453515,
+      "quoted": 4.65,
+      "abs_diff": 0.0281918116546489,
+      "rel_diff": 0.0060627551945481506,
+      "tolerance": 0.015,
+      "flagged": true,
+      "note": "Recomputed via Eq. (54) minus Eq. (28); flags any mismatch > 0.015."
+    },
+    {
+      "id": "AUD-17",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.12 Eq. (57)",
+      "claim": "Im(C_tilde^(III)) ~= 0.530",
+      "computed": 0.5246484089799278,
+      "quoted": 0.53,
+      "abs_diff": 0.0053515910200722105,
+      "rel_diff": 0.010097341547306057,
+      "tolerance": 0.01,
+      "flagged": false,
+      "note": "Recomputed via Eq. (54) minus Eq. (28); flags any mismatch > 0.01."
+    },
+    {
+      "id": "AUD-18",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.16 Eq. (A.11)",
+      "claim": "K_1^(1) = (13 - 3)/(18 pi) exact identity from f''(0)=-1 and I_v(1)=5/12",
+      "computed": 0.17683882565766149,
+      "quoted": 0.17683882565766149,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0,
+      "tolerance": 1e-14,
+      "flagged": false,
+      "note": "Exact analytic identity verified independently."
+    },
+    {
+      "id": "AUD-19",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.10 Eq. (45)",
+      "claim": "Re(C^(I)) ~= 0.256",
+      "computed": 0.25581145983435605,
+      "quoted": 0.256,
+      "abs_diff": 0.0001885401656439578,
+      "rel_diff": 0.0007364850220467102,
+      "tolerance": 0.001,
+      "flagged": false,
+      "note": "Computed by rotating sigma = s e^{-i pi/6} with u = t^3."
+    },
+    {
+      "id": "AUD-20",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.10 Eq. (45)",
+      "claim": "Im(C^(I)) ~= 0.325",
+      "computed": 0.32474857304756644,
+      "quoted": 0.325,
+      "abs_diff": 0.0002514269524335755,
+      "rel_diff": 0.0007736213921033092,
+      "tolerance": 0.001,
+      "flagged": false,
+      "note": "Computed by rotating sigma = s e^{-i pi/6} with u = t^3."
+    },
+    {
+      "id": "AUD-21",
+      "source": "PC-847 card / arXiv:2003.06909v4",
+      "location": "Card line 104 / MMF20 Eq. (28)",
+      "claim": "Im(c_2^{bubble}) = -13/(18 pi sqrt(3)) from mode 1 (-5) + mode 2 (-8)",
+      "computed": -0.1327273266756166,
+      "quoted": -0.1327273266756166,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0,
+      "tolerance": 1e-14,
+      "flagged": false,
+      "note": "Exact polarization split: 5/13 (mode 1) + 8/13 (mode 2)."
+    },
+    {
+      "id": "AUD-22",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.11 Fig. 4 legend vs Eq. (50)",
+      "claim": "Fig. 4 legend prints 0.99 vs Eq. (50) -0.995 (rounding/truncation check)",
+      "computed": 0.995012270187727,
+      "quoted": 0.99,
+      "abs_diff": 0.005012270187726986,
+      "rel_diff": 0.005062899179522208,
+      "tolerance": 0.001,
+      "flagged": true,
+      "note": "Expected truncation flag: exact 0.995012 differs from Fig. 4 label 0.99 by 0.005012 (>0.001)."
+    },
+    {
+      "id": "AUD-23",
+      "source": "arXiv:2003.06909v4",
+      "location": "p.2 Table I (3g) & p.7 Eq. (26)",
+      "claim": "L=3 2-bubble chain prefactor |c_3^{bubble}| = Theta(1) nonzero (uncomputed in MMF20)",
+      "computed": 0.0013174296525370092,
+      "quoted": 0.0013174296525370092,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0,
+      "tolerance": 0.0,
+      "flagged": false,
+      "note": "MMF20 states scaling alpha^3 chi^{5/3} without numerical prefactor; Theorem 1 supplies exact c_3^{bubble}."
+    },
+    {
+      "id": "AUD-24",
+      "source": "arXiv:2003.06909v4 vs arXiv:2109.00634v1",
+      "location": "MMF20 Eq. (11) vs MF22 Eqs. (33a)-(33c)",
+      "claim": "Exact Airy IBP identity int_0^inf [MMF20 - MF22] du = 0 at chi = 1",
+      "computed": 3.2460946831371645e-12,
+      "quoted": 0.0,
+      "abs_diff": 3.2460946831371645e-12,
+      "rel_diff": 3.2460946831371646e+288,
+      "tolerance": 1e-09,
+      "flagged": false,
+      "note": "Exact identity via d/du[(u^2/(2(1+u)^2)) f_1(z)] = u/(1+u)^3 f_1(z) - u/(3(1+u)^2) f''(z)."
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "source": "arXiv:2003.06909v4",
+      "title": "Mironov, Meuren & Fedotov (2020), PRD 102, 053005",
+      "status": "manual_reading_only",
+      "note": "Card source 1; Eqs. (1)-(57), Table I-II, Appendix A visually inspected via rendered PNGs (pp. 5, 6, 8, 10, 11, 12, 15, 16, 17). Note p.6 footnote 3 flags Narozhny (1980) extra 1/|chi| typo."
+    },
+    {
+      "id": "MAN-02",
+      "source": "arXiv:2109.00634v1",
+      "title": "Mironov & Fedotov (2022), PRD 105, 033005",
+      "status": "manual_reading_only",
+      "note": "Card source 2; pp. 14-15 rendered & inspected (Eqs. (32)-(39), Ritus basis decomposition of bubble-chain mass operator and dressed electron propagator). Minor notation slip on p.15 Eq. (33): f_1(z) integral prints '-1' instead of '-e^{-iz sigma}' (matching Ritus [12] / MMF20 Eq. (A.5) requires -e^{-iz sigma})."
+    },
+    {
+      "id": "MAN-03",
+      "source": "arXiv:2605.12479v3",
+      "title": "Y. V. Selivanov, A. A. Mironov, A. I. Alexeenko, and A. M. Fedotov (2026), Cutting rules in strong field QED with application to trident pair production",
+      "status": "manual_reading_only",
+      "note": "Card source 3; open PDF downloaded (1.74 MB, 57 pp., 27 Oct 2026); abstract & sign convention verified (opposite sign M_Seliv = -M; Veltman-type cutting rules and finite-phase trident cancellation)."
+    },
+    {
+      "id": "MAN-04",
+      "source": "arXiv:2609.31366v1",
+      "title": "M. A. Lopez-Lopez, G. Audagnotto, and A. Di Piazza (2026), Renormalized perturbation theory in an intense background electromagnetic field",
+      "status": "manual_reading_only",
+      "note": "Card source 4; open PDF downloaded (528 KB, 52 pp., 25 Sep 2026); title, authors, and scope verified."
+    },
+    {
+      "id": "MAN-05",
+      "source": "doi:10.1140/epjp/s13360-025-07057-7",
+      "title": "G. Sarri et al. (2025), Eur. Phys. J. Plus 140, 1151",
+      "status": "manual_reading_only",
+      "note": "Card source 5; open PDF downloaded (938 KB, 17 pp.) & Crossref metadata verified (Input to the European strategy for particle physics: strong-field QED)."
+    },
+    {
+      "id": "MAN-06",
+      "source": "arXiv:2203.00019v2",
+      "title": "A. Fedotov, A. Ilderton, F. Karbstein, B. King, D. Seipt, H. Taya, and G. Torgrimsson (2023), Phys. Rep. 1010, 1-138",
+      "status": "manual_reading_only",
+      "note": "Card source 6; open PDF downloaded (13.46 MB, 176 pp., 31 Jan 2023); review of Ritus-Narozhny conjecture and missing 2/3-loop vertex diagrams."
+    },
+    {
+      "id": "MAN-07",
+      "source": "doi:10.1007/BF01120220",
+      "title": "V. I. Ritus (1985), J. Sov. Laser Res. 6, 497-617",
+      "status": "manual_reading_only",
+      "note": "Card source 7; open PDF downloaded (8.45 MB, 121 pp.); p. 1 visually checked (Trudy FIAN 111 translation)."
+    },
+    {
+      "id": "MAN-08",
+      "source": "arXiv:2006.15370v1",
+      "title": "A. Di Piazza and M. A. Lopez-Lopez (2020), PRD 102, 076018",
+      "status": "manual_reading_only",
+      "note": "Card source 8 (also INSPIRE open PDF HTTP 200, 26 pp., 27 Jun 2020); 1-loop vertex in plane wave / LCFA."
+    },
+    {
+      "id": "MAN-09",
+      "source": "arXiv:1901.00317v2",
+      "title": "A. Ilderton (2019), PRD 99, 085002",
+      "status": "manual_reading_only",
+      "note": "Card source 9; open PDF downloaded (734 KB, 8 pp., 28 Mar 2019); finite-pulse path dependence vs pure CCF high-chi limit."
+    },
+    {
+      "id": "MAN-10",
+      "source": "arXiv:2106.13720v2",
+      "title": "A. Di Piazza and T. Patuleanu (2021), PRD 104, 076003",
+      "status": "manual_reading_only",
+      "note": "Open PDF downloaded (22 pp., 5 Oct 2021); On the electron mass shift in an intense plane wave."
+    },
+    {
+      "id": "MAN-11",
+      "source": "arXiv:1812.08673v2",
+      "title": "T. Podszus and A. Di Piazza (2019), PRD 99, 076004",
+      "status": "manual_reading_only",
+      "note": "Open PDF downloaded (29 pp., 6 Apr 2019); High-energy behavior of strong-field QED in an intense plane wave."
+    },
+    {
+      "id": "MAN-12",
+      "source": "arXiv:2103.14637v1",
+      "title": "T. Podszus and A. Di Piazza (2021), PRD 104, 016014",
+      "status": "manual_reading_only",
+      "note": "Open PDF downloaded (31 pp., 26 Mar 2021); First-order strong-field QED processes including the damping of particles states."
+    },
+    {
+      "id": "MAN-13",
+      "source": "arXiv:1608.02261v1",
+      "title": "A. Fedotov (2017), J. Phys. Conf. Ser. 826, 012027",
+      "status": "manual_reading_only",
+      "note": "Open PDF downloaded (8 pp., 7 Aug 2016); Conjecture of perturbative QED breakdown at alpha chi^{2/3} >= 1."
+    },
+    {
+      "id": "MAN-14",
+      "source": "arXiv:2403.19034v3",
+      "title": "U. Hernandez Acosta and B. Kampfer (2025)",
+      "status": "manual_reading_only",
+      "note": "Open PDF downloaded (26 pp., 12 Mar 2025); Note on Klein-Nishina effect in strong-field QED: the case of nonlinear Compton scattering."
+    },
+    {
+      "id": "MAN-15",
+      "source": "arXiv:2101.12111v2",
+      "title": "T. Heinzl, A. Ilderton, and B. King (2021), PRL 127, 061601",
+      "status": "manual_reading_only",
+      "note": "Open PDF downloaded (8 pp., 26 Jul 2021); unitarity and reducible diagrams."
+    },
+    {
+      "id": "MAN-16",
+      "source": "arXiv:1410.5478",
+      "title": "B. King (2015), PRA 91, 033415",
+      "status": "manual_reading_only",
+      "note": "Open PDF downloaded (8 pp.); double Compton scattering in a CCF vs Morozov & Ritus (1975)."
+    }
+  ]
+}
